@@ -18,3 +18,9 @@ env/
 .DS_Store
 Thumbs.db
 *.log
+.vscode/
+.commandcode/
+
+# Local databases & runtime logs
+chroma_db/
+*.jsonl
