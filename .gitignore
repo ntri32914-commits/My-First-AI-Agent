@@ -24,3 +24,5 @@ Thumbs.db
 # Local databases & runtime logs
 chroma_db/
 *.jsonl
+a.svg
+bai5.svg
