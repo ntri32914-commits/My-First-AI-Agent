@@ -26,3 +26,7 @@ chroma_db/
 *.jsonl
 a.svg
 bai5.svg
+
+# Study notes & sample outputs
+ghi-chu-*.md
+mau-ket-qua-*.md
